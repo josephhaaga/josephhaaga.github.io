@@ -10,8 +10,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^5.0.3",
+    "@astrojs/mdx": "^7.0.3",
     "@astrojs/rss": "^4.0.18",
-    "astro": "^6.4.8"
+    "astro": "^7.1.3"
   }
 }
